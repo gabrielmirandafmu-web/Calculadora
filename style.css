@@ -1,0 +1,87 @@
+:root {
+    --neon-ciano: #00f5ff;
+    --neon-azul: #344fe7;
+    --fundo: #0a0a1a;
+}
+
+body {
+    background-color: var(--fundo);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.Calculadora {
+    transform: perspective(900px) rotateX(8deg) rotateY(-8deg);
+    transition: transform 0.4s;
+    background-color: #12122b;
+    border: 2px solid var(--neon-ciano);
+    box-shadow: 0 0 10px var(--neon-ciano),
+                0 0 30px var(--neon-ciano),
+                inset 0 0 15px rgba(0, 245, 255, 0.3);
+    padding: 20px;
+    border-radius: 16px;
+}
+
+.Calculadora:hover{
+    transform: perspective(900px) rotateX(0) rotateY(0);
+}
+
+#visor {
+    width: 100%;
+    height: 60px;
+    font-size: 28px;
+    text-align: right;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+    background-color: #000000;
+}
+
+.botoes {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+
+}
+
+button {
+    border: 2px solid var(--neon-ciano);
+    color: var(--neon-ciano);
+    background-color: transparent;
+    text-shadow: 0 0 8px var(--neon-ciano);
+    box-shadow: 0 6px 0 #00868c, 0 0 15px var(--neon-ciano);
+    padding: 20px;
+    font-size: 20px;
+    cursor: pointer;
+    font-family: Arial, sans-serif;
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: var(--neon-ciano);
+    color: #0a0a1a;
+}
+
+button:active {
+    transform: translateY(5px);
+    box-shadow: 0 1px 0 #00868c, 0 0 15px var(--neon-ciano);
+}
+
+.largo {
+    grid-column: span 2;
+}
+
+.extra-largo {
+    grid-column: span 3;
+}
+
+.operador {
+    background-color: var(--neon-azul);
+}
+.operador:hover {
+    background-color: var(--neon-azul);
+    color: #0a0a1a;
+}
