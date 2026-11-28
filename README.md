@@ -1,7 +1,3 @@
-# Calculadora
-Calculadora web feita com HTML, CSS e JavaScript puro. Realiza as operações básicas, com layout simples e responsivo.
-
-
 # Calculadora JS
 
 Calculadora web desenvolvida com HTML, CSS e JavaScript, sem bibliotecas.
